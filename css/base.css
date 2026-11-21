@@ -87,7 +87,7 @@ section {
 /* MAIN */
 main {
     background: var(--main-bg);
-    border-radius: 1rem;
+    border-radius: 1rem 1rem 0 0;
     padding: 1rem;
 }
 
@@ -163,6 +163,28 @@ main {
             width: 100%;
         }
     }
+}
+
+.flex {
+    display: flex;
+    flex-flow: row wrap;
+    gap: 1rem;
+
+    .flex-item {
+        display: flex;
+        flex-flow: row nowrap;
+        align-items: center;
+        gap: 2rem;
+        flex: 1;
+    }
+}
+
+/* SHAPES */
+.circle {
+    min-width: 100px;
+    aspect-ratio: 1/1;
+    background: var(--card-bg);
+    border-radius: 100%;
 }
 
 /* ICONS */
