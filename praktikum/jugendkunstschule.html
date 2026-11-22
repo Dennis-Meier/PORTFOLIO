@@ -7,7 +7,7 @@
 
     <title>DM - Praktikum: Jugendkunstschule</title>
 
-    <link rel="shortcut icon" href="assets/logo-files/logomark.webp" type="image/x-icon">
+    <link rel="shortcut icon" href="/assets/logo-files/logomark.webp" type="image/x-icon">
 
     <link rel="stylesheet" href="/css/reset.css">
     <link rel="stylesheet" href="/css/base.css">
@@ -39,90 +39,101 @@
         <div class="wrapper">
             <section id="jugendkunstschule">
                 <h2>Die Jugendkunstschule</h2>
-                <div class="bento-grid bento-layout">
 
-                    <!-- Tile A -->
-                    <article class="bento-item bento-slot--a bento-item--center">
-                        <img src="/assets/jugendkunstschule/icon_gestaltung.png" alt="">
-                        <h3>Gestaltung</h3>
-                    </article>
+                <div class="flex-grid">
+                    <div class="card icon-card" id="c-1">
+                        <img src="/assets/jugendkunstschule/icon_gestaltung.png" alt="Pinsel-icon für Gestaltung">
+                        <h2>Gestaltung</h2>
+                    </div>
 
-                    <!-- Tile B -->
-                    <article class="bento-item bento-slot--b">
+                    <div class="card img-card" id="c-2">
                         <iframe
                             src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d432.3031780160459!2d8.715686265562406!3d52.19839650622861!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47ba1263270acdff%3A0xc91d026b54bc24bd!2sJugendkunstschule%20der%20Stadt%20L%C3%B6hne!5e0!3m2!1sen!2sde!4v1795111090153!5m2!1sen!2sde"
                             width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
                             referrerpolicy="strict-origin-when-cross-origin">
                         </iframe>
-
-                        <div class="bento-item__overlay">
-                            <p>3. UG Werretalhalle<br>
-                                Alte Bünder Straße 14<br>
-                                32584 Löhne</p>
+                        <div class="descr card">
+                            <p>3. UG Werretalhalle</p>
+                            <p>Alte Bünder Straße 14</p>
+                            <p>32584 Löhne</p>
                         </div>
-                    </article>
+                    </div>
 
-                    <!-- Tile C -->
-                    <article class="bento-item bento-slot--c">
-                        <img class="bento-item__media" src="/assets/jugendkunstschule/tmp-cavetown.JPG"
-                            alt="sorry if youre blind">
-                    </article>
-
-                    <!-- Tile D -->
-                    <article class="bento-item bento-slot--d bento-item--center">
-                        <img src="/assets/jugendkunstschule/icon_medien.png" alt="sorry if youre blind">
-                        <h3>Medien</h3>
-                    </article>
-
-                    <!-- Tile E -->
-                    <article class="bento-item bento-slot--e">
-                        <img class="bento-item__media" src="/assets/jugendkunstschule/floor-plan-tmp.jpeg"
-                            alt="sorry if youre blind">
-
-                        <div class="bento-item__overlay">
-                            <h3>Räumlichkeiten</h3>
+                    <div class="card img-card" id="c-2">
+                        <img src="/assets/jugendkunstschule/raum_draussen.png" alt="">
+                        <div class="descr card">
+                            <h2>Eingang</h2>
                         </div>
-                    </article>
+                    </div>
 
-                    <!-- Tile F -->
-                    <article class="bento-item bento-slot--f bento-item--center">
-                        <img src="/assets/jugendkunstschule/icon_theater.png" alt="sorry if youre blind">
-                        <h3>Theater</h3>
-                    </article>
+                    <div class="card icon-card" id="c-1">
+                        <img src="/assets/jugendkunstschule/icon_medien.png" alt="Pinsel-icon für Gestaltung">
+                        <h2>Medien</h2>
+                    </div>
 
-                    <!-- Tile G -->
-                    <article class="bento-item bento-slot--g bento-item--center">
-                        <h3>mehr...</h3>
-                    </article>
+                    <div class="card icon-card" id="c-1">
+                        <img src="/assets/jugendkunstschule/icon_theater.png" alt="Pinsel-icon für Gestaltung">
+                        <h2>Theater</h2>
+                    </div>
+
+                    <div class="card img-card" id="c-2">
+                        <img src="/assets/jugendkunstschule/raum_werkraum.png" alt="">
+                        <div class="descr card">
+                            <h2>Werkraum</h2>
+                        </div>
+                    </div>
+
+                    <div class="card img-card" id="c-3">
+                        <img src="/assets/jugendkunstschule/raum_kritzelraum.png" alt="">
+                        <div class="descr card">
+                            <h2>Kritzelraum</h2>
+                        </div>
+                    </div>
+
+                    <div class="card img-card" id="c-3">
+                        <img src="/assets/jugendkunstschule/raum_zeichenraum.png" alt="">
+                        <div class="descr card">
+                            <h2>Zeicheraum</h2>
+                        </div>
+                    </div>
                 </div>
             </section>
 
             <section id="arbeitsbereich">
                 <h2>Mein Arbeitsalltag</h2>
+                <img src="/assets/tmp.png" alt="">
             </section>
 
             <section id="projekte">
                 <h2>Meine Projekte</h2>
                 <div class="grid">
-                    <div class="grid-item">
-                        <img src="/assets/jugendkunstschule/project_figure.jpeg" alt="Project Figure">
-                        <h3>Izuku Mydoryia Figur</h3>
-                        <p class="light">Analog | Mangaday | ...</p>
+                    <div class="img-card">
+                        <img src="/assets/jugendkunstschule/project_figure.jpeg" alt="Project 1">
+                        <div class="descr card">
+                            <h3>Projekte</h3>
+                            <p>idk</p>
+                        </div>
                     </div>
-                    <div class="grid-item">
-                        <img src="/assets/jugendkunstschule/project_website.JPG" alt="Webseite">
-                        <h3>JKS Wesbesite</h3>
-                        <p class="light">Digital | Webdesign | Figma</p>
+                    <div class="img-card">
+                        <img src="/assets/jugendkunstschule/project_props.png" alt="Project 1">
+                        <div class="descr card">
+                            <h3>Projekte</h3>
+                            <p>idk</p>
+                        </div>
                     </div>
-                    <div class="grid-item">
-                        <img src="/assets/jugendkunstschule/project_props.png" alt="Teleskop">
-                        <h3>Theater Requisiten</h3>
-                        <p class="light">Analog | Pappmaché | ...</p>
+                    <div class="img-card">
+                        <img src="/assets/jugendkunstschule/project_wall.jpg" alt="Project 1">
+                        <div class="descr card">
+                            <h3>Projekte</h3>
+                            <p>idk</p>
+                        </div>
                     </div>
-                    <div class="grid-item">
-                        <img src="/assets/jugendkunstschule/project_wall.jpg" alt="Wand">
-                        <h3>Wand Bemalung</h3>
-                        <p class="light">Analog | ...</p>
+                    <div class="img-card">
+                        <img src="/assets/jugendkunstschule/project_website.JPG" alt="Project 1">
+                        <div class="descr card">
+                            <h3>Projekte</h3>
+                            <p>idk</p>
+                        </div>
                     </div>
                 </div>
             </section>
@@ -131,15 +142,27 @@
                 <h2>Was ich mitnehme</h2>
                 <div class="flex">
                     <div class="flex-item">
-                        <div class="circle"></div>
+                        <div class="circle">
+                            <svg class="icon">
+                                <use href="/assets/sprites.svg#icon-interessen-kommunizieren"></use>
+                            </svg>
+                        </div>
                         <h3>Interessen kommunizieren</h3>
                     </div>
                     <div class="flex-item">
-                        <div class="circle"></div>
+                        <div class="circle">
+                            <svg class="icon">
+                                <use href="/assets/sprites.svg#icon-eigene-ideen-einbringen"></use>
+                            </svg>
+                        </div>
                         <h3>Eigene Ideen einbringen</h3>
                     </div>
                     <div class="flex-item">
-                        <div class="circle"></div>
+                        <div class="circle">
+                            <svg class="icon">
+                                <use href="/assets/sprites.svg#icon-verantworung-uebernehmen"></use>
+                            </svg>
+                        </div>
                         <h3>Verantwortung übernehmen</h3>
                     </div>
                 </div>
