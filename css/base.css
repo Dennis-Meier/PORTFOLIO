@@ -21,6 +21,9 @@
     /* TEXT */
     --text: var(--ink-blue);
     --headings: var(--ink-blue);
+
+    /* MARGINS */
+    --card-img-offset: 1rem;
 }
 
 .wrapper {
@@ -109,6 +112,14 @@ main {
     }
 }
 
+.flex-grid.img-grid {
+    img {
+        object-fit: cover;
+        width: 30%;
+        flex: 1 300px;
+    }
+}
+
 /* grid */
 .grid {
     display: grid;
@@ -137,6 +148,10 @@ main {
     background: var(--card-bg);
     padding: 0.5rem;
     border-radius: 1rem;
+
+    h2 {
+        font-size: clamp(2rem, 2vw, 4rem);
+    }
 }
 
 .img-card {
@@ -151,7 +166,8 @@ main {
         border-radius: 1rem;
         object-fit: cover;
         height: 100%;
-        width: 100%;
+        width: calc(100% - (var(--card-img-offset))*2);
+        margin: 0 var(--card-img-offset);
     }
 
     .descr {
@@ -170,10 +186,18 @@ main {
     align-items: center;
 }
 
+a .img-card:hover {
+
+    img,
+    iframe {
+        border: var(--orange) 4px solid;
+    }
+}
+
 
 /* SHAPES */
 .circle {
-    width: 100px;
+    min-width: 100px;
     aspect-ratio: 1/1;
     background: var(--card-bg);
     border-radius: 100%;

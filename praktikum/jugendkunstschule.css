@@ -1,5 +1,5 @@
 .card#c-1 {
-    flex-basis: 200px;
+    flex-basis: 250px;
 }
 
 .card#c-2 {
@@ -7,5 +7,19 @@
 }
 
 .card#c-3 {
-    flex-basis: 500px;
+    flex-basis: 450px;
+}
+
+.card#c-4 {
+    flex-basis: 450px;
+    height: 600px;
+}
+
+.card#c-5 {
+    flex-basis: 450px;
+    height: 600px;
+
+    img {
+        object-position: 0;
+    }
 }

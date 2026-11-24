@@ -5,4 +5,9 @@
             width: 400px;
         }
     }
+
+    .card#c-2 {
+        flex-basis: 900px;
+        min-height: 600px;
+    }
 }
